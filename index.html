@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PIXEL PET</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="app">
+        <header class="header">
+            <div>
+                <h1>PIXEL PET <span>♡</span></h1>
+                <p>Your little digital companion</p>
+            </div>
+            <div class="online">
+                <span></span> ONLINE
+            </div>
+        </header>
+
+        <section class="room">
+            <div class="weather">
+                <span id="weatherIcon">🌤️</span>
+                <div>
+                    <strong id="temperature">--°C</strong>
+                    <small id="weatherText">กำลังตรวจสอบอากาศ...</small>
+                </div>
+            </div>
+
+            <div class="cat-area">
+                <div id="speech" class="speech">
+                    เมี้ยว! มาเล่นกันเถอะ
+                </div>
+
+                <img
+                    id="cat"
+                    src="assets/cat/idle.png"
+                    alt="Pixel Cat"
+                >
+
+                <div class="cat-name" id="catName">Mochi</div>
+                <div class="cat-mood" id="mood">♡ กำลังมีความสุข</div>
+            </div>
+
+            <div class="room-floor"></div>
+        </section>
+
+        <section class="status">
+            <h2>MY PET STATUS</h2>
+
+            <div class="status-item">
+                <div class="status-label">
+                    <span>❤️ ความสุข</span>
+                    <span id="happinessValue">80%</span>
+                </div>
+                <div class="bar">
+                    <div id="happinessBar" class="fill happiness"></div>
+                </div>
+            </div>
+
+            <div class="status-item">
+                <div class="status-label">
+                    <span>⚡ พลังงาน</span>
+                    <span id="energyValue">80%</span>
+                </div>
+                <div class="bar">
+                    <div id="energyBar" class="fill energy"></div>
+                </div>
+            </div>
+
+            <div class="status-item">
+                <div class="status-label">
+                    <span>🐾 ความสนิท</span>
+                    <span id="bondValue">0%</span>
+                </div>
+                <div class="bar">
+                    <div id="bondBar" class="fill bond"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="actions">
+            <h2>INTERACTION</h2>
+            <div class="buttons">
+                <button onclick="petCat()">
+                    <span>🖐️</span>
+                    ลูบหัว
+                </button>
+
+                <button onclick="playCat()">
+                    <span>🧶</span>
+                    เล่น
+                </button>
+
+                <button onclick="feedCat()">
+                    <span>🐟</span>
+                    ให้อาหาร
+                </button>
+            </div>
+        </section>
+
+        <footer>
+            <span>PIXEL PET v1.0</span>
+            <span>Made with ♡</span>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
